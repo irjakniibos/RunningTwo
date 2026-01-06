@@ -14,7 +14,7 @@ function App() {
       <HeroSection personal={runnerData.personal} />
       <CoreStats stats={runnerData.stats} />
       <RunningJourney journey={runnerData.journey} />
-      <VisualSupport visualData={runnerData.visualData} />
+      <VisualSupport visualData={runnerData.visualData} contact={runnerData.contact} />
       <Gallery gallery={runnerData.gallery} />
       <ContactSection contact={runnerData.contact} />
     </div>

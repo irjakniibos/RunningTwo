@@ -69,7 +69,7 @@ export const runnerData = {
 
   // Kontak & Social Media
   contact: {
-    strava: "https://www.strava.com/athletes/yourprofile",
+    strava: "https://www.strava.com/athletes/158713177",
     instagram: "https://instagram.com/yourhandle",
     email: "your.email@example.com"
   },

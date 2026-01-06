@@ -1,7 +1,7 @@
 import React from 'react';
 import './VisualSupport.css';
 
-const VisualSupport = ({ visualData }) => {
+const VisualSupport = ({ visualData, contact }) => {
   // Menghitung max value untuk scaling
   const maxMileage = Math.max(...visualData.monthlyMileage.map(m => m.distance));
   const maxPace = Math.max(...visualData.paceProgress.map(p => p.pace));
@@ -102,7 +102,7 @@ const VisualSupport = ({ visualData }) => {
         <div className="strava-cta fade-in-up" style={{animationDelay: '0.4s'}}>
           <p className="strava-text">Lihat data lengkap di Strava</p>
           <a 
-            href="https://www.strava.com" 
+            href={contact.strava} 
             target="_blank" 
             rel="noopener noreferrer"
             className="strava-button"
