@@ -2,9 +2,10 @@
 export const runnerData = {
   // Informasi Personal
   personal: {
-    name: "Your Name",
+    name: "Irza Yaumil Syahrar",
     tagline: "Runner | Journey Seeker",
-    philosophy: "Lari bukan tentang seberapa cepat, tetapi tentang seberapa konsisten dan jujur prosesnya."
+    philosophy: "Lari bukan tentang seberapa cepat, tetapi tentang seberapa konsisten dan jujur prosesnya.",
+    profileImage: "/profile.jpg"
   },
 
   // Statistik Inti

@@ -6,7 +6,12 @@ const HeroSection = ({ personal }) => {
     <section className="hero-section">
       <div className="container">
         <div className="hero-content fade-in-up">
-          <h1 className="hero-name">{personal.name}</h1>
+          <div className="hero-header">
+            <div className="hero-profile-image">
+              <img src={personal.profileImage} alt={personal.name} />
+            </div>
+            <h1 className="hero-name">{personal.name}</h1>
+          </div>
           <p className="hero-tagline">{personal.tagline}</p>
           <blockquote className="hero-philosophy">
             "{personal.philosophy}"
