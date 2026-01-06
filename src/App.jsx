@@ -3,6 +3,7 @@ import HeroSection from './components/HeroSection';
 import CoreStats from './components/CoreStats';
 import RunningJourney from './components/RunningJourney';
 import VisualSupport from './components/VisualSupport';
+import Gallery from './components/Gallery';
 import ContactSection from './components/ContactSection';
 import { runnerData } from './data/runnerData';
 import './App.css';
@@ -14,6 +15,7 @@ function App() {
       <CoreStats stats={runnerData.stats} />
       <RunningJourney journey={runnerData.journey} />
       <VisualSupport visualData={runnerData.visualData} />
+      <Gallery gallery={runnerData.gallery} />
       <ContactSection contact={runnerData.contact} />
     </div>
   );

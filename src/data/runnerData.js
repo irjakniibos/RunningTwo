@@ -72,5 +72,47 @@ export const runnerData = {
     strava: "https://www.strava.com/athletes/yourprofile",
     instagram: "https://instagram.com/yourhandle",
     email: "your.email@example.com"
+  },
+
+  // Gallery
+  gallery: {
+    images: [
+      {
+        url: "/gallery/run1.jpg",
+        caption: "Morning Run - Sunrise"
+      },
+      {
+        url: "/gallery/run2.jpg",
+        caption: "Trail Running Adventure"
+      },
+      {
+        url: "/gallery/run3.jpg",
+        caption: "Half Marathon Finish"
+      },
+      {
+        url: "/gallery/run4.jpg",
+        caption: "Training Session"
+      },
+      {
+        url: "/gallery/run5.jpg",
+        caption: "Running Community"
+      },
+      {
+        url: "/gallery/run6.jpg",
+        caption: "Race Day Preparation"
+      },
+      {
+        url: "/gallery/run7.jpg",
+        caption: "Post-Run Recovery"
+      },
+      {
+        url: "/gallery/run8.jpg",
+        caption: "Mountain Trail"
+      },
+      {
+        url: "/gallery/run9.jpg",
+        caption: "Personal Best Achievement"
+      }
+    ]
   }
 };
