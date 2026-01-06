@@ -3,6 +3,11 @@ import './Gallery.css';
 
 const Gallery = ({ gallery }) => {
   const [selectedImage, setSelectedImage] = useState(null);
+  const [loadedImages, setLoadedImages] = useState({});
+
+  const handleImageLoad = (index) => {
+    setLoadedImages(prev => ({ ...prev, [index]: true }));
+  };
 
   const openModal = (image) => {
     setSelectedImage(image);
@@ -26,10 +31,14 @@ const Gallery = ({ gallery }) => {
               style={{animationDelay: `${index * 0.1}s`}}
               onClick={() => openModal(image)}
             >
+              {!loadedImages[index] && <div className="gallery-placeholder"></div>}
               <img 
                 src={image.url} 
                 alt={image.caption}
                 loading="lazy"
+                decoding="async"
+                onLoad={() => handleImageLoad(index)}
+                className={loadedImages[index] ? 'loaded' : 'loading'}
               />
               <div className="gallery-overlay">
                 <span className="gallery-icon">🔍</span>
@@ -45,7 +54,12 @@ const Gallery = ({ gallery }) => {
         <div className="gallery-modal" onClick={closeModal}>
           <div className="modal-content" onClick={(e) => e.stopPropagation()}>
             <button className="modal-close" onClick={closeModal}>×</button>
-            <img src={selectedImage.url} alt={selectedImage.caption} />
+            <img 
+              src={selectedImage.url} 
+              alt={selectedImage.caption}
+              loading="eager"
+              decoding="async"
+            />
             <p className="modal-caption">{selectedImage.caption}</p>
           </div>
         </div>
